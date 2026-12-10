@@ -11,6 +11,9 @@ INSTITUTION = "University of Baghdad"
 COLLEGE = "College of Artificial Intelligence"
 DEPARTMENT = "Department of Bioinformatics Application"
 ACADEMIC_LEVEL = "Master's degree"
+DEFAULT_STUDENT_NAMES = "Razan Ayman, Ola Mahmoud"
+DEFAULT_SUPERVISOR_NAME = "DR. Wisam Salo"
+DEFAULT_ACADEMIC_YEAR = "Preparatory stage"
 
 MAX_SEQUENCE_LENGTH = 50_000  # Protects Streamlit Community Cloud memory & CPU
 MIN_SEQUENCE_LENGTH = 70

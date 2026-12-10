@@ -26,6 +26,9 @@ from modules.config import (
     APP_SUBTITLE,
     COLLEGE,
     CRITERION_LABELS,
+    DEFAULT_ACADEMIC_YEAR,
+    DEFAULT_STUDENT_NAMES,
+    DEFAULT_SUPERVISOR_NAME,
     DEPARTMENT,
     INSTITUTION,
     VERIFIED_REFERENCES,
@@ -123,7 +126,7 @@ def generate_txt_report(
         "=" * 80,
         f"{APP_NAME} — {APP_SUBTITLE}",
         f"Institution: {INSTITUTION} | {COLLEGE} | {DEPARTMENT} ({ACADEMIC_LEVEL})",
-        f"Students: {meta.get('students', '[Student Name(s)]')} | Supervisor: {meta.get('supervisor', '[Supervisor Name]')} | Year: {meta.get('year', '[Academic Year]')}",
+        f"Students: {meta.get('students', DEFAULT_STUDENT_NAMES)} | Supervisor: {meta.get('supervisor', DEFAULT_SUPERVISOR_NAME)} | Year: {meta.get('year', DEFAULT_ACADEMIC_YEAR)}",
         f"Analysis Date: {now_str}",
         "Probe Design Status: DISABLED (SYBR Green / dye-based qPCR forward & reverse primers only)",
         "=" * 80,
@@ -265,9 +268,9 @@ def generate_pdf_report(
     story.append(
         Paragraph(
             f"<b>Academic Affiliation:</b> {INSTITUTION} | {COLLEGE} | {DEPARTMENT} ({ACADEMIC_LEVEL})<br/>"
-            f"<b>Student(s):</b> {meta.get('students', '[Student Name(s)]')} | "
-            f"<b>Supervisor:</b> {meta.get('supervisor', '[Supervisor Name]')} | "
-            f"<b>Academic Year:</b> {meta.get('year', '[Academic Year]')}<br/>"
+            f"<b>Student(s):</b> {meta.get('students', DEFAULT_STUDENT_NAMES)} | "
+            f"<b>Supervisor:</b> {meta.get('supervisor', DEFAULT_SUPERVISOR_NAME)} | "
+            f"<b>Academic Year:</b> {meta.get('year', DEFAULT_ACADEMIC_YEAR)}<br/>"
             f"<b>Date of Analysis:</b> {now_str} | <b>Assay Mode:</b> Dye-Based qPCR (SYBR Green) — Probe Design Disabled",
             body,
         )
