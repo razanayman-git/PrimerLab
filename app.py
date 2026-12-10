@@ -13,9 +13,12 @@ from modules.config import (
     APP_TAGLINE,
     COLLEGE,
     CRITERION_LABELS,
+    DEFAULT_ACADEMIC_YEAR,
     DEFAULT_EXAMPLE_DESCRIPTION,
     DEFAULT_EXAMPLE_ID,
     DEFAULT_EXAMPLE_SEQUENCE,
+    DEFAULT_STUDENT_NAMES,
+    DEFAULT_SUPERVISOR_NAME,
     DEPARTMENT,
     ENGLISH_ARABIC_GLOSSARY,
     INSTITUTION,
@@ -136,9 +139,9 @@ def _init_session_state() -> None:
         "recommendation": None,
         "selected_candidate_id": None,
         "pipeline_executed": False,
-        "student_names": "[Student Name(s)]",
-        "supervisor_name": "[Supervisor Name]",
-        "academic_year": "[Academic Year]",
+        "student_names": DEFAULT_STUDENT_NAMES,
+        "supervisor_name": DEFAULT_SUPERVISOR_NAME,
+        "academic_year": DEFAULT_ACADEMIC_YEAR,
     }
     for k, v in defaults.items():
         if k not in st.session_state:
@@ -1372,9 +1375,9 @@ def _render_reports_page() -> None:
         return
 
     meta = {
-        "students": st.session_state.get("student_names", "[Student Name(s)]"),
-        "supervisor": st.session_state.get("supervisor_name", "[Supervisor Name]"),
-        "year": st.session_state.get("academic_year", "[Academic Year]"),
+        "students": st.session_state.get("student_names", DEFAULT_STUDENT_NAMES),
+        "supervisor": st.session_state.get("supervisor_name", DEFAULT_SUPERVISOR_NAME),
+        "year": st.session_state.get("academic_year", DEFAULT_ACADEMIC_YEAR),
     }
 
     c1, c2, c3 = st.columns(3)
