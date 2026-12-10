@@ -1,0 +1,294 @@
+/* PrimerLab Custom Scientific Dashboard Stylesheet */
+
+:root {
+    --navy: #0F172A;
+    --teal: #0D9488;
+    --cyan: #06B6D4;
+    --white: #FFFFFF;
+    --light-gray: #F1F5F9;
+    --success: #16A34A;
+    --warning: #F59E0B;
+    --error: #DC2626;
+    --border: #E2E8F0;
+    --muted: #475569;
+}
+
+.main .block-container {
+    padding-top: 1.5rem;
+    padding-bottom: 2.5rem;
+    max-width: 1320px;
+}
+
+/* Logo SVG sizing guard */
+.primerlab-logo-box svg {
+    width: 100% !important;
+    height: 100% !important;
+    display: block;
+}
+
+/* Sidebar styling */
+[data-testid="stSidebar"] {
+    background-color: #0F172A;
+    color: #F1F5F9;
+}
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3,
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] span,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] .stCaption {
+    color: #F1F5F9 !important;
+}
+
+/* Ensure sidebar alerts (st.info / st.success) remain high-contrast */
+[data-testid="stSidebar"] [data-testid="stAlert"] {
+    background-color: #1E293B !important;
+    border: 1px solid #0D9488 !important;
+    border-radius: 10px !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stAlert"] p,
+[data-testid="stSidebar"] [data-testid="stAlert"] span,
+[data-testid="stSidebar"] [data-testid="stAlert"] div {
+    color: #F8FAFC !important;
+}
+
+[data-testid="stSidebar"] .stRadio > label {
+    color: #94A3B8 !important;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.78rem;
+    letter-spacing: 0.04em;
+}
+
+/* Hero Banner */
+.primerlab-hero {
+    background: linear-gradient(135deg, #0F172A 0%, #134E4A 60%, #0D9488 100%);
+    color: #FFFFFF;
+    padding: 1.9rem 2.2rem;
+    border-radius: 16px;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.18);
+}
+
+.primerlab-hero h1 {
+    color: #FFFFFF !important;
+    font-size: 2.15rem;
+    font-weight: 800;
+    margin: 0 0 0.35rem 0;
+    letter-spacing: -0.02em;
+}
+
+.primerlab-hero .subtitle {
+    color: #CCFBF1;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.45rem;
+}
+
+.primerlab-hero .tagline {
+    color: #67E8F9;
+    font-size: 0.92rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+/* Section Headers */
+.section-banner {
+    background-color: #F1F5F9;
+    border-left: 5px solid #0D9488;
+    padding: 0.9rem 1.25rem;
+    border-radius: 0 12px 12px 0;
+    margin-bottom: 1.25rem;
+}
+
+.section-banner h2 {
+    color: #0F172A;
+    margin: 0;
+    font-size: 1.45rem;
+    font-weight: 700;
+}
+
+.section-banner p {
+    color: #475569;
+    margin: 0.25rem 0 0 0;
+    font-size: 0.95rem;
+}
+
+/* Metric / KPI Cards */
+.kpi-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-top: 4px solid #0D9488;
+    border-radius: 12px;
+    padding: 0.85rem 1rem;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+    height: 100%;
+    word-break: normal;
+    overflow-wrap: break-word;
+}
+
+.kpi-card.cyan { border-top-color: #06B6D4; }
+.kpi-card.success { border-top-color: #16A34A; }
+.kpi-card.warning { border-top-color: #F59E0B; }
+.kpi-card.error { border-top-color: #DC2626; }
+.kpi-card.navy { border-top-color: #0F172A; }
+
+.kpi-label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: #475569;
+    margin-bottom: 0.25rem;
+}
+
+.kpi-value {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: #0F172A;
+    line-height: 1.2;
+}
+
+.kpi-sub {
+    font-size: 0.78rem;
+    color: #64748B;
+    margin-top: 0.25rem;
+}
+
+/* Responsive Workflow Grid */
+.workflow-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(125px, 1fr));
+    gap: 10px;
+    margin-top: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.workflow-step {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    padding: 0.85rem 0.65rem;
+    text-align: center;
+    box-shadow: 0 1px 4px rgba(15, 23, 42, 0.04);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 88px;
+}
+
+.workflow-step .step-num {
+    display: inline-block;
+    width: 26px;
+    height: 26px;
+    line-height: 26px;
+    border-radius: 50%;
+    background-color: #0D9488;
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 0.8rem;
+    margin-bottom: 0.4rem;
+}
+
+.workflow-step .step-title {
+    font-weight: 700;
+    font-size: 0.84rem;
+    color: #0F172A;
+    line-height: 1.25;
+}
+
+/* Status Badges */
+.badge {
+    display: inline-block;
+    padding: 0.22rem 0.65rem;
+    border-radius: 9999px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.badge-accepted {
+    background-color: #DCFCE7;
+    color: #166534;
+    border: 1px solid #86EFAC;
+}
+
+.badge-rejected {
+    background-color: #FEE2E2;
+    color: #991B1B;
+    border: 1px solid #FCA5A5;
+}
+
+.badge-warning {
+    background-color: #FEF3C7;
+    color: #92400E;
+    border: 1px solid #FCD34D;
+}
+
+.badge-info {
+    background-color: #CFFAFE;
+    color: #155E75;
+    border: 1px solid #67E8F9;
+}
+
+/* Recommended Primer Card */
+.recommended-card {
+    background: linear-gradient(180deg, #FFFFFF 0%, #F0FDFA 100%);
+    border: 2px solid #0D9488;
+    border-radius: 16px;
+    padding: 1.25rem 1.4rem;
+    box-shadow: 0 8px 20px rgba(13, 148, 136, 0.10);
+    margin-bottom: 1.1rem;
+}
+
+.primer-seq-box {
+    font-family: "Courier New", Courier, monospace;
+    background-color: #0F172A;
+    color: #F1F5F9;
+    padding: 0.65rem 0.9rem;
+    border-radius: 8px;
+    font-size: 0.98rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    word-break: break-all;
+}
+
+/* Sequence Alignment Box */
+.seq-viewer {
+    font-family: "Courier New", Courier, monospace;
+    background-color: #F8FAFC;
+    border: 1px solid #CBD5E1;
+    border-radius: 10px;
+    padding: 1rem;
+    font-size: 0.88rem;
+    line-height: 1.75;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    word-break: break-all;
+}
+
+/* Affiliation Card */
+.affiliation-box {
+    background-color: #F1F5F9;
+    border: 1px solid #CBD5E1;
+    border-radius: 12px;
+    padding: 1.15rem 1.35rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .primerlab-hero {
+        padding: 1.25rem;
+    }
+    .primerlab-hero h1 {
+        font-size: 1.6rem;
+    }
+    .kpi-value {
+        font-size: 1.2rem;
+    }
+}
