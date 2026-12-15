@@ -7,6 +7,7 @@
 - **College:** College of Artificial Intelligence
 - **Department:** Department of Bioinformatics Application
 - **Academic Level:** Master's degree
+- **Student Name(s):** Razan Ayman, Ola Mahmoud
 
 ---
 
