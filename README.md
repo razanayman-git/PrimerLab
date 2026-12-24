@@ -21,11 +21,11 @@ PrimerLab **does not** design TaqMan probes, hydrolysis probes, internal oligonu
 ### Core Capabilities (APER Pipeline)
 1. **DNA Input & Validation:** Supports manual DNA/FASTA paste and `.fasta`/`.fa`/`.fna`/`.txt` uploads parsed with Biopython (`Bio.SeqIO`), including multi-record selection and IUPAC validation.
 2. **Primer3-py Computation Engine:** Generates up to 100 candidate primer pairs using Nearest-Neighbor thermodynamics (`SantaLucia 1998`).
-3. **Scientific Property Extraction:** Computes length, Nearest-Neighbor $T_m$, educational Wallace $T_m$, GC%, $\Delta T_m$, homopolymers, amplicon coordinates, hairpin/homodimer/heterodimer structures, and local template matches.
+3. **Scientific Property Extraction:** Computes length, Nearest-Neighbor T<sub>m</sub>, educational Wallace T<sub>m</sub>, GC%, ΔT<sub>m</sub>, homopolymers, amplicon coordinates, hairpin/homodimer/heterodimer structures, and local template matches.
 4. **Hard-Constraint Filtering:** Rejects unsuitable candidates, records every violated constraint, and separates advisory warnings from mandatory failures.
 5. **Dual-Mode Transparent Ranking:**
-   - **Mode A (Default):** Native Primer3 pair penalty (ascending).
-   - **Mode B:** Configurable APER Weighted Quality Score ($0\text{–}100$).
+   * **Mode A (Default):** Native Primer3 pair penalty (ascending).
+   * **Mode B:** Configurable APER Weighted Quality Score (0–100).
 6. **Explainable Recommendations:** Dynamically explains why Rank 1 was selected and compares Rank 1 against Rank 2 using actual calculated properties.
 7. **Interactive Visualizations & Exports:** Plotly charts, sequence binding maps, and downloadable **CSV**, **FASTA**, **TXT**, and **ReportLab PDF** scientific reports.
 
